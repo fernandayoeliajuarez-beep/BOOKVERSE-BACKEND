@@ -18,7 +18,7 @@ const conexion = mysql.createConnection(configuracion);
 
 conexion.connect((error) => {
     if (error) {
-        console.error("Error al conectar con MySQL:", error.message);
+        console.error("Error al conectar con MySQL:", error);
         return;
     }
 
